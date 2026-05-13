@@ -1,3 +1,5 @@
+<img width="263" height="309" alt="image" src="https://github.com/user-attachments/assets/899b3872-c526-42f6-a9d6-ed0f8dfd63b1" />
+
 # MIPS Assembly Calculator (MARS)
 
 A simple command-line calculator written in MIPS assembly language and executed using the MARS simulator.
